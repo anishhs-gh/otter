@@ -1,0 +1,82 @@
+# Otter configuration
+#
+# Otter looks for config in this order:
+#   1. the file given with `otter --config <path>`
+#   2. ./otter.toml in the directory you launch otter from (project-local)
+#   3. ~/.config/otter/otter.toml
+#      (or $XDG_CONFIG_HOME/otter/otter.toml if XDG_CONFIG_HOME is set)
+#
+# For a global config, copy this file there:
+#   mkdir -p ~/.config/otter
+#   cp otter.toml.example ~/.config/otter/otter.toml
+#
+# Every setting is optional and the values below are the defaults — a
+# missing file, or any option you delete, falls back to exactly this.
+# A malformed file never blocks the editor: Otter starts with defaults
+# and shows the parse error in the status bar.
+#
+# You can also point at any config file per invocation:
+#   otter --config /path/to/other.toml file.go
+
+# Color theme. One of:
+#   otter | nord | dracula | gruvbox | monokai | solarized-light
+# Can be overridden per run with `otter --theme <name>`, or switched live
+# from the command palette (Ctrl+P → "Set Theme…").
+theme = "otter"
+
+# Width of one indentation level, in columns. Valid range 1–16;
+# out-of-range values silently fall back to 4.
+tab_size = 4
+
+# When true, pressing Tab inserts a real \t character instead of spaces.
+use_tabs = false
+
+# Show line numbers in the left gutter.
+# Toggle live: Ctrl+P → "Toggle Line Numbers".
+line_numbers = true
+
+# Mouse support: click to place the cursor, drag to select, double-click
+# word, triple-click line, wheel scroll, click tabs. Disable if you prefer
+# the terminal's native text selection.
+mouse = true
+
+# Copy the previous line's leading whitespace when pressing Enter.
+# Toggle live: Ctrl+P → "Toggle Auto-Indent".
+auto_indent = true
+
+# Highlight the line the cursor is on.
+highlight_current_line = true
+
+# Strip trailing whitespace from every line on each save.
+# Also available as a one-off: Ctrl+P → "Trim Trailing Whitespace".
+trim_trailing_whitespace = false
+
+# Automatically save modified files when switching tabs and when quitting
+# (skips buffers that have no filename yet).
+auto_save = false
+
+# Git integration: current branch in the status bar plus added/modified/
+# deleted markers in the gutter. Degrades gracefully outside a repo or
+# when git is not installed. Refresh manually: Ctrl+P → "Refresh Git Status".
+git = true
+
+# Syntax highlighting (200+ languages, auto-detected from the filename and
+# contents; force one with `otter --lang <name>` or Ctrl+P → "Set Language…").
+# Automatically disabled for files larger than 1 MiB to stay fast.
+syntax = true
+
+# Number of lines kept visible between the cursor and the top/bottom edge
+# while scrolling. Valid range 0–10; out-of-range values fall back to 2.
+scroll_margin = 2
+
+# Auto-close pairs: typing ( [ { " ' ` inserts the closing half with the
+# cursor in between; typing the closer skips over an existing one;
+# Backspace inside an empty pair deletes both; typing an opener with a
+# selection wraps the selection. Quotes only pair where it is unambiguous
+# (so apostrophes inside words type normally).
+auto_pairs = true
+
+# Clickable scrollbars: a vertical bar on the right edge when the file is
+# taller than the window, and a horizontal bar above the status line when
+# lines run wider than the window. Click or drag them to scroll.
+scrollbars = true

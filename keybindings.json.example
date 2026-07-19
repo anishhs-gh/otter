@@ -1,0 +1,18 @@
+{
+  "_readme": "Copy to ./keybindings.json (project) or ~/.config/otter/keybindings.json (global). Map a command id to one key or a list. Custom keys run before the defaults, so they can override them. Keys: ctrl+<key>, alt+<key> (option+ works too), f1-f12, and ctrl/alt/shift + up/down/left/right/home/end/pgup/pgdn/delete/insert. Bad entries are reported in the status bar at startup and skipped.",
+
+  "toggle-comment": ["ctrl+l", "f5"],
+  "save-as": "ctrl+t",
+  "find-next": "f8",
+
+  "_all_command_ids": [
+    "save", "save-as", "open-file", "new-file", "close-tab",
+    "next-tab", "previous-tab", "find", "find-next", "find-previous",
+    "replace", "go-to-line", "toggle-comment", "toggle-regex-search",
+    "undo", "redo", "cut", "copy", "paste", "select-all",
+    "delete-line", "duplicate-line", "move-line-up", "move-line-down",
+    "format-document", "trim-trailing-whitespace", "set-language",
+    "set-theme", "toggle-line-numbers", "toggle-auto-indent",
+    "refresh-git-status", "help", "quit"
+  ]
+}

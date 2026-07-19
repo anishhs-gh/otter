@@ -1,0 +1,17 @@
+# Build artifacts
+/otter
+/dist/
+
+# Local user config — the *.example files are the committed references
+/otter.toml
+/keybindings.json
+
+# Internal planning docs, not part of the published project
+/KEYBINDINGS_PLAN.md
+/PLAN_FINAL.md
+/Otter_Project_Plan.md
+
+# OS / editor noise
+.DS_Store
+*.log
+*.swp
